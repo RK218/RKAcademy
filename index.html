@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>
+        RK Academy
+    </title>
+
+    <link
+rel="stylesheet"
+href="frontend/style.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+
+    <h1 class="logo">
+        RK Academy
+    </h1>
+
+    <nav>
+
+        <a href="#home">
+            Home
+        </a>
+
+        <a href="#courses">
+            Courses
+        </a>
+
+        <a href="#myCourses">
+            My Courses
+        </a>
+    
+
+        <a href="#mockTests">
+            Mock Tests
+        </a>
+
+    </nav>
+
+</header>
+
+<!-- HERO SECTION -->
+
+<section
+id="home"
+class="hero">
+
+    <h2>
+        One stop platform for all skillboosters🚀
+    </h2>
+
+    <p>
+        Start your learning journey and unlock your potential with our wide range of courses.
+    </p>
+
+    <a href="#courses">
+
+        <button>
+            Explore Courses
+        </button>
+
+    </a>
+
+</section>
+
+<!-- COURSES -->
+
+<section id="courses">
+
+    <div class="course-header">
+
+        <h2 class="heading">
+            Flagship Courses
+        </h2>
+
+        <p
+        class="show-all-btn"
+        onclick="toggleAllCourses()">
+
+            Show All Courses →
+
+        </p>
+
+    </div>
+
+    <!-- MAIN COURSE CARD -->
+
+    <div class="course-selector-card">
+
+        <div
+        id="courseButtons"
+        class="course-buttons">
+        </div>
+
+    </div>
+
+    <!-- ALL COURSES CARD -->
+
+    <div
+    id="allCoursesCard"
+    class="course-selector-card all-courses-card">
+
+        <div
+        id="allCourseButtons"
+        class="course-buttons">
+        </div>
+
+    </div>
+
+    <div
+    id="classContainer"
+    class="class-container">
+    </div>
+
+</section>
+
+<!-- MY COURSES -->
+
+<section id="myCourses">
+
+    <h2 class="heading">
+        My Courses
+    </h2>
+
+    <div
+    id="myCoursesContainer"
+    class="course-grid">
+    </div>
+
+   <div class="clear-btn-container">
+
+<button
+class="clear-btn"
+onclick="clearEnrollments()">
+
+Clear Enrollments
+
+</button>
+
+</div>
+
+</section>
+
+<!-- MOCK TESTS -->
+
+<section id="mockTests">
+
+    <h2 class="heading">
+        Mock Tests
+    </h2>
+
+    <div
+    id="mockTestContainer"
+    class="course-grid">
+    </div>
+
+</section>
+
+<script src="frontend/script.js"></script>
+
+</body>
+
+</html>
